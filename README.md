@@ -28,6 +28,4 @@ This project analyzes sales performance, profit trends, customer behavior, and r
 - Tracked customer purchasing trends.
 - Evaluated sales and profit performance.
 
-## Dashboard Preview
 
-(Add screenshots below)
